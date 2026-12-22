@@ -78,7 +78,7 @@ const navItems = computed<NavigationMenuItem[]>(() => [
             <UNavigationMenu :items="navItems" variant="link" highlight />
 
             <template #right>
-                <UColorModeSelect />
+                <UColorModeSwitch />
                 <ULocaleSelect :model-value="locale" :locales="Object.values(locales)" @update:model-value="setLocale($event)" />
             </template>
 
