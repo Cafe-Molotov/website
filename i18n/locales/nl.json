@@ -7,8 +7,8 @@
     },
     "hours": {
         "title": "Openingsuren",
-        "open": "Wo - Za: OPEN om 18:00",
-        "closed": "Zo - Di: GESLOTEN"
+        "open": "Di - Vr: OPEN om 18:00, Za: OPEN om 20:00",
+        "closed": "Zo - Ma: GESLOTEN"
     },
     "events": {
         "title": "Komende evenementen"

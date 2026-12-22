@@ -7,8 +7,8 @@
     },
     "hours": {
         "title": "Opening hours",
-        "open": "Wed - Sat: OPEN at 18:00",
-        "closed": "Sun - Tue: CLOSED"
+        "open": "Tue - Fri: OPEN at 18:00, Sat: OPEN at 20:00",
+        "closed": "Sun - Mon: CLOSED"
     },
     "events": {
         "title": "Upcoming events",
